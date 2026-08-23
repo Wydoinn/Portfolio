@@ -18,7 +18,16 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "Santhosh - Portfolio",
   description: profile.tagline,
-  keywords: ["AI engineer", "machine learning", "GenAI", "LLM", "RAG", "computer vision", "portfolio", profile.name],
+  keywords: [
+    "AI engineer",
+    "machine learning",
+    "GenAI",
+    "LLM",
+    "RAG",
+    "computer vision",
+    "portfolio",
+    profile.name,
+  ],
   authors: [{ name: profile.name, url: profile.github }],
   icons: {
     icon: "/favicon.svg",

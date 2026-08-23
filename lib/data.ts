@@ -82,25 +82,21 @@ export interface Project {
   status: ProjectStatus;
   summary: string;
   detail: string;
-  stack: string[];
   flow?: string[];
   href?: string;
   repo?: string;
   liveUrl?: string;
-  featured?: boolean;
 }
 
 export const projects: Project[] = [
-  // Featured: strongest GenAI / systems-building work, shown first.
   {
     pid: "01",
     name: "VibeGuard",
     status: "ACTIVE",
-    featured: true,
     summary: "Privacy-first AI writing auditor for better tone, clarity, readability, and inclusivity.",
     detail:
       "A browser-based writing assistant that helps refine language directly where people write, with a focus on useful feedback and privacy-conscious workflows.",
-    stack: ["TypeScript", "AI", "Writing Tool", "Tone Analysis"],
+    flow: ["Write", "Tone Analysis", "Actionable Feedback", "Refine"],
     repo: "https://github.com/Wydoinn/VibeGuard",
     liveUrl: "https://vibeguarddd.vercel.app/",
   },
@@ -108,11 +104,10 @@ export const projects: Project[] = [
     pid: "02",
     name: "Echoes",
     status: "ACTIVE",
-    featured: true,
     summary: "AI-powered reflections and artistic visualizations for emotional experiences.",
     detail:
       "Transforms written reflections into personalized visual and emotional artifacts, combining a gentle journaling ritual with generative AI expression.",
-    stack: ["TypeScript", "AI", "Generative Art", "Reflection"],
+    flow: ["Reflection", "Emotion Analysis", "Generative Visual", "Personal Artifact"],
     repo: "https://github.com/Wydoinn/Echoes",
     liveUrl: "https://echoesss.vercel.app/",
   },
@@ -120,12 +115,10 @@ export const projects: Project[] = [
     pid: "03",
     name: "TalentOS",
     status: "STABLE",
-    featured: true,
     summary:
       "AI recruitment platform covering onboarding, assessment, screening, resume intelligence, and anti-spoofing - local-first end to end.",
     detail:
       "Designed and built an AI recruitment platform for onboarding, assessment, and screening workflows. It includes ATS-style candidate scoring and ranking, plus identity verification and facial-liveness detection to help prevent spoofing during remote assessments.",
-    stack: ["GenAI", "LLMs", "Computer Vision", "Candidate Scoring"],
     flow: ["Onboarding", "Assessment", "Screening", "Liveness Verification", "Scoring & Ranking"],
     repo: "https://github.com/Wydoinn/TalentOS",
   },
@@ -133,17 +126,13 @@ export const projects: Project[] = [
     pid: "04",
     name: "TeleICU Monitoring System",
     status: "STABLE",
-    featured: true,
     summary:
       "Real-time video monitoring that helps one intensivist supervise multiple ICU patients at once.",
     detail:
       "Combines YOLOv10 detection with Deep SORT tracking for real-time video-based monitoring, improving visibility and care-team efficiency.",
-    stack: ["Python", "YOLOv10", "Deep SORT", "Video Processing", "Healthcare AI"],
     flow: ["Video Feed", "YOLOv10 Detection", "Deep SORT Tracking", "Real-Time Visibility"],
     repo: "https://github.com/Wydoinn/TeleICU-Monitoring-System",
   },
-
-  // ML / computer vision: supporting evidence of research and modeling depth.
   {
     pid: "05",
     name: "Traffic Vision",
@@ -151,7 +140,7 @@ export const projects: Project[] = [
     summary: "Real-time YOLOv8 vehicle detection driving live traffic-signal optimization.",
     detail:
       "Real-time vehicle detection, counting, and flow analysis feeding a live dashboard, used to drive signal-timing optimization end to end from camera feed to insight.",
-    stack: ["YOLOv8", "Python", "OpenCV"],
+    flow: ["Live Video", "Object Detection", "Traffic Analysis", "Signal Optimization"],
     repo: "https://github.com/Wydoinn/Traffic-Vision",
   },
   {
@@ -161,7 +150,7 @@ export const projects: Project[] = [
     summary: "Reproducible MLOps pipeline for equipment-failure prediction, with tracked experiments and containerized deployment.",
     detail:
       "Uses the AI4I 2020 predictive-maintenance dataset in a reproducible pipeline with MLflow experiment tracking and Docker-based deployment.",
-    stack: ["Machine Learning", "MLflow", "Docker", "MLOps", "AI4I 2020"],
+    flow: ["Raw Data", "Preprocessing", "Model Training", "Evaluation", "Monitoring & Retraining"],
     repo: "https://github.com/Wydoinn/Predictive-Maintenance-System",
   },
   {
@@ -171,7 +160,7 @@ export const projects: Project[] = [
     summary: "Vision Transformer reproduced from scratch, 85.52% test accuracy.",
     detail:
       "Full reproduction of ViT-B/16 using PyTorch + timm, with ImageNet pretraining, cosine LR schedule, and AdamW. Includes training-curve analysis, attention-map visualization, and an error breakdown - research rigor over just a training script.",
-    stack: ["PyTorch", "timm", "Jupyter"],
+    flow: ["ImageNet Pretraining", "CIFAR-100 Fine-Tuning", "Attention Analysis", "Error Breakdown"],
     repo: "https://github.com/Wydoinn/ViT-Cifar100-Reproduction",
   },
 ];

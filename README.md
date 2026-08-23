@@ -1,4 +1,4 @@
-# Santhosh — Portfolio
+# Portfolio
 
 Personal portfolio site with a terminal / process-monitor visual theme.
 

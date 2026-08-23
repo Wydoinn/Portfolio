@@ -7,10 +7,10 @@ export const siteUrl = "https://santhosh.dev";
 
 export const profile = {
   name: "Santhosh",
-  role: "AI / GenAI Engineer",
+  role: "AI Engineer",
   location: "Chennai, Tamil Nadu, India",
   tagline:
-    "Building production-oriented LLM, RAG, agentic, and computer-vision systems - with Python, LangChain, LangGraph, and modern deployment workflows.",
+    "Building practical AI systems across machine learning, deep learning, computer vision, and generative AI - from model development to deployment.",
   email: "santhoshs1881@gmail.com",
   github: "https://github.com/Wydoinn",
   kaggle: "https://www.kaggle.com/wydoinn",
@@ -21,9 +21,9 @@ export const profile = {
 
 export const stats = [
   { label: "building", value: "AI Systems" },
-  { label: "working with", value: "Agents + RAG" },
-  { label: "specialty", value: "Computer Vision" },
-  { label: "current role", value: "GenAI Engineer" },
+  { label: "working with", value: "ML · DL · GenAI" },
+  { label: "specialties", value: "Vision + MLOps" },
+  { label: "current role", value: "AI Engineer" },
 ];
 
 export const experience = {
@@ -197,17 +197,17 @@ export const pipeline = [
     id: "understand",
     number: "02",
     eyebrow: "understand",
-    label: "multimodal intelligence",
-    detail: "Vision models, embeddings, parsing, and dependable retrieval.",
-    tools: ["YOLO", "Embeddings"],
+    label: "model intelligence",
+    detail: "ML, deep-learning, vision, embedding, and retrieval models matched to the problem.",
+    tools: ["PyTorch", "YOLO"],
   },
   {
     id: "reason",
     number: "03",
     eyebrow: "reason",
-    label: "context-aware decisions",
-    detail: "RAG and agents turn evidence into grounded next steps.",
-    tools: ["LangChain", "LangGraph"],
+    label: "evaluated decisions",
+    detail: "Predictions, detection, and RAG workflows turn evidence into reliable next steps.",
+    tools: ["Scikit-Learn", "LangChain"],
   },
   {
     id: "orchestrate",

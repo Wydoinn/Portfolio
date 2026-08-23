@@ -9,7 +9,7 @@ const BOOT_LINES = [
   "$ whoami",
   `> ${profile.name.toLowerCase()} - ${profile.role.toLowerCase()}`,
   "$ focus --show",
-  "> llm systems · rag · agents · computer vision",
+  "> machine learning · deep learning · computer vision · genai",
   "$ status --check",
   `> ${profile.status}, based in ${profile.location.toLowerCase()}`,
 ];

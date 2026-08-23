@@ -69,7 +69,7 @@ export default function Projects() {
                         <span className="rounded-full border border-line/80 px-2 py-0.5 text-ink/70 transition-colors group-hover:border-amber/30 group-hover:text-ink">
                           {step}
                         </span>
-                        {i < p.flow.length - 1 && <span aria-hidden className="text-line">→</span>}
+                        {i < p.flow!.length - 1 && <span aria-hidden className="text-line">→</span>}
                       </span>
                     ))}
                   </div>

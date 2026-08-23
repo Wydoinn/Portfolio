@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Santhosh">
+  <defs>
+    <linearGradient id="s" x1="16" y1="14" x2="48" y2="51" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD15A"/>
+      <stop offset=".52" stop-color="#FFB000"/>
+      <stop offset="1" stop-color="#EA8500"/>
+    </linearGradient>
+    <filter id="glow" x="8" y="8" width="48" height="48" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0A0C0B"/>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="none" stroke="#242B27" stroke-width="2"/>
+  <path d="M45.5 19.5C42.3 16.8 38.1 15.3 33.4 15.3c-8.2 0-13.8 4.2-13.8 10.4 0 6.5 5.2 8.7 13.6 10.6 6.1 1.4 8.2 2.4 8.2 5 0 2.5-2.7 4.1-7.1 4.1-4.8 0-8.5-1.9-11.6-5.2l-5.2 5.3c4 4.5 9.5 6.8 16.6 6.8 9.1 0 15-4.3 15-11.4 0-6.5-4.5-9.1-13.6-11.1-6.4-1.4-8.3-2.5-8.3-4.8 0-2.2 2.2-3.6 5.8-3.6 3.8 0 7.1 1.5 9.5 4.1l5-5Z" fill="url(#s)" filter="url(#glow)"/>
+  <circle cx="47.5" cy="17" r="3" fill="#5EEAD4"/>
+</svg>

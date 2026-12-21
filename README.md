@@ -63,3 +63,10 @@ npm run start    # serve the production build
 3. Deploy. No environment variables are needed.
 4. Update `siteUrl` in `lib/data.ts` to the final production domain (used
    for metadata, JSON-LD, sitemap, and robots.txt).
+
+## Support the Project
+
+If you enjoy this project, consider supporting its continued development.
+
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Wydoinn)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/wydoinn)

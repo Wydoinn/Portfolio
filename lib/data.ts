@@ -31,7 +31,7 @@ export const currentProject: ProjectCardData = {
   summary: "A city guide in English and Tamil. Explore Chennai through historic maps, neighbourhood walks and live events.",
   repo: "https://github.com/Wydoinn/Chennai-Unfolded",
   image: "/chennai.webp",
-  liveUrl: "", // Add the public demo URL here when it launches.
+  liveUrl: "https://chennai-unfolded.vercel.app",
 };
 
 export const experience = {

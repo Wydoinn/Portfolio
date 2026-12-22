@@ -1,10 +1,10 @@
 # Portfolio
 
-Personal portfolio site with a terminal / process-monitor visual theme.
+Personal portfolio for Santhosh, AI engineer in Chennai.
 
 ## Features
 
-- Boot-log style animated hero, custom cursor, particle background
+- Canvas artwork, current project feature and expandable project archive
 - Command palette (`⌘K` / `Ctrl+K`) for quick navigation
 - Project, experience, testimonials, tech stack, and pipeline-diagram sections
 - Inline PDF resume viewer at `/resume`

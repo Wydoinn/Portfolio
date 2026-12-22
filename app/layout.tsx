@@ -8,15 +8,11 @@ import "@fontsource/jetbrains-mono/500.css";
 import "@fontsource/jetbrains-mono/700.css";
 import "./globals.css";
 import { profile, siteUrl } from "@/lib/data";
-import ParticleField from "@/components/ParticleField";
-import CursorGlow from "@/components/CursorGlow";
-import CustomCursor from "@/components/CustomCursor";
-import ScrollProgress from "@/components/ScrollProgress";
 import CommandPalette from "@/components/CommandPalette";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Santhosh - Portfolio",
+  title: `${profile.name} | ${profile.role}`,
   description: profile.tagline,
   keywords: [
     "AI engineer",
@@ -68,10 +64,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body className="relative bg-bg text-ink font-sans antialiased selection:bg-amber selection:text-bg">
-        <ParticleField />
-        <CursorGlow />
-        <CustomCursor />
-        <ScrollProgress />
         <CommandPalette />
         {children}
       </body>

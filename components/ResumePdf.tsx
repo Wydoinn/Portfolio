@@ -18,15 +18,15 @@ export default function ResumePdf() {
         <div className="border border-line bg-surface shadow-2xl shadow-black/20">
           <div className="flex flex-col gap-5 border-b border-line bg-surface2 px-5 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-7">
             <div>
-              <p className="font-mono text-xs uppercase tracking-wide text-amber">cat /documents/resume.pdf</p>
-              <h1 className="mt-2 font-mono text-xl font-bold text-ink sm:text-2xl">resume</h1>
+              <p className="font-mono text-xs uppercase tracking-wide text-amber">Santhosh</p>
+              <h1 className="mt-2 font-mono text-xl font-bold text-ink sm:text-2xl">Resume</h1>
             </div>
             <a
               href={profile.resumeUrl}
               download="Santhosh-Resume.pdf"
               className="w-fit rounded-full border border-amber px-4 py-2 font-mono text-xs font-medium text-amber transition-colors hover:bg-amber hover:text-bg"
             >
-              download pdf ↓
+              Download PDF ↓
             </a>
           </div>
 

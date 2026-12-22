@@ -1,16 +1,21 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { profile } from "@/lib/data";
+import { profile, currentProject } from "@/lib/data";
 
 const commands = [
-  { label: "Go to Work", href: "#projects", group: "navigate" },
-  { label: "Go to Experience", href: "#experience", group: "navigate" },
-  { label: "Go to Pipeline", href: "#pipeline", group: "navigate" },
-  { label: "Go to Stack", href: "#stack", group: "navigate" },
-  { label: "Go to Contact", href: "#contact", group: "navigate" },
+  { label: currentProject.name, href: currentProject.repo, group: "project" },
+  { label: "Go to Work", href: "/#projects", group: "navigate" },
+  { label: "Go to Experience", href: "/#experience", group: "navigate" },
+  { label: "Go to Pipeline", href: "/#pipeline", group: "navigate" },
+  { label: "Go to Stack", href: "/#stack", group: "navigate" },
+  { label: "Go to Contact", href: "/#contact", group: "navigate" },
   { label: "Open Resume", href: "/resume", group: "navigate" },
-  { label: "Email Santhosh", href: `mailto:${profile.email}`, group: "connect" },
+  {
+    label: "Email Santhosh",
+    href: `mailto:${profile.email}`,
+    group: "connect",
+  },
   { label: "GitHub", href: profile.github, group: "connect" },
   { label: "Kaggle", href: profile.kaggle, group: "connect" },
   { label: "X / Twitter", href: profile.x, group: "connect" },
@@ -21,7 +26,9 @@ export default function CommandPalette() {
   const [query, setQuery] = useState("");
   const [index, setIndex] = useState(0);
 
-  const filtered = commands.filter((c) => c.label.toLowerCase().includes(query.toLowerCase()));
+  const filtered = commands.filter((c) =>
+    c.label.toLowerCase().includes(query.toLowerCase()),
+  );
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
@@ -61,6 +68,7 @@ export default function CommandPalette() {
       className="fixed inset-0 z-[200] flex items-start justify-center bg-bg/80 backdrop-blur-sm px-4 pt-[14vh]"
       role="dialog"
       aria-modal="true"
+      aria-label="Quick navigation"
       onClick={() => setOpen(false)}
     >
       <div
@@ -71,6 +79,7 @@ export default function CommandPalette() {
           <span className="text-muted text-sm">›</span>
           <input
             autoFocus
+            aria-label="Search commands"
             value={query}
             onChange={(e) => {
               setQuery(e.target.value);
@@ -85,12 +94,15 @@ export default function CommandPalette() {
                 e.preventDefault();
                 setIndex((i) => Math.max(i - 1, 0));
               }
-              if (e.key === "Enter" && filtered[index]) go(filtered[index].href);
+              if (e.key === "Enter" && filtered[index])
+                go(filtered[index].href);
             }}
             placeholder="Type a command or search…"
             className="w-full bg-transparent text-sm text-ink placeholder:text-muted outline-none"
           />
-          <kbd className="text-[10px] text-muted border border-line rounded px-1.5 py-0.5">esc</kbd>
+          <kbd className="text-[10px] text-muted border border-line rounded px-1.5 py-0.5">
+            esc
+          </kbd>
         </div>
         <ul className="max-h-72 overflow-y-auto py-2">
           {filtered.length === 0 && (
@@ -103,11 +115,15 @@ export default function CommandPalette() {
                 onClick={() => go(c.href)}
                 onMouseEnter={() => setIndex(i)}
                 className={`flex w-full items-center justify-between px-4 py-2.5 text-left text-sm transition-colors ${
-                  i === index ? "bg-amber/10 text-amber" : "text-ink hover:bg-surface2"
+                  i === index
+                    ? "bg-amber/10 text-amber"
+                    : "text-ink hover:bg-surface2"
                 }`}
               >
                 <span>{c.label}</span>
-                <span className="text-[10px] text-muted uppercase">{c.group}</span>
+                <span className="text-[10px] text-muted uppercase">
+                  {c.group}
+                </span>
               </button>
             </li>
           ))}

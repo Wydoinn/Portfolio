@@ -2,40 +2,37 @@
 // EDIT THIS FILE to update site content. Nothing else needed.
 // ─────────────────────────────────────────────────────────────
 
-// Update once the site is deployed to its final domain.
-export const siteUrl = "https://santhosh.dev";
+export const siteUrl = "https://santhoshhh.vercel.app";
 
 export const profile = {
   name: "Santhosh",
   role: "AI Engineer",
   location: "Chennai, Tamil Nadu, India",
   tagline:
-    "Building practical AI systems across machine learning, deep learning, computer vision, and generative AI - from model development to deployment.",
+    "I build AI systems for computer vision, document search and generative applications.",
   email: "santhoshs1881@gmail.com",
   github: "https://github.com/Wydoinn",
   kaggle: "https://www.kaggle.com/wydoinn",
   x: "https://x.com/Wydoinn_",
   resumeUrl: "/Resume.pdf",
-  status: "OPEN_TO_WORK",
+  status: "Open to work",
 };
 
-export const stats = [
-  { label: "building", value: "AI Systems" },
-  { label: "working with", value: "ML · DL · GenAI" },
-  { label: "specialties", value: "Vision + MLOps" },
-  { label: "current role", value: "AI Engineer" },
-];
+export const currentProject = {
+  name: "Chennai Unfolded",
+  summary: "A city guide in English and Tamil. Explore Chennai through historic maps, neighbourhood walks and live events.",
+  repo: "https://github.com/Wydoinn/Chennai-Unfolded",
+  image: "/chennai.webp",
+};
 
 export const experience = {
   role: "AI Apprentice",
   company: "CGI Information Systems and Management Consultants",
   period: "Jan 2026 - Present",
   highlights: [
-    "Engineered production-oriented GenAI applications using RAG, LangChain, LangGraph, FastAPI, and LLM orchestration workflows.",
-    "Built AI systems spanning project governance, recruitment intelligence, and document/data analysis - each with its own retrieval, scoring, and reporting logic.",
-    "Designed end-to-end pipelines covering ingestion, retrieval, inference, analytics, orchestration, and deployment.",
-    "Implemented RAG pipelines, agentic workflows, embedding-based retrieval, and vector-database integrations.",
-    "Deployed AI applications on GCP using Vertex AI with cloud-based model and application deployment workflows.",
+    "Built tools for project governance, candidate screening and document analysis using FastAPI, LangChain and LangGraph.",
+    "Designed retrieval pipelines that use embeddings and vector databases to find relevant documents for language models.",
+    "Deployed models and applications on Google Cloud with Vertex AI.",
   ],
 };
 
@@ -74,25 +71,26 @@ export const testimonials: Testimonial[] = [
   },
 ];
 
-export type ProjectStatus = "ACTIVE" | "STABLE" | "ARCHIVED";
-
 export interface Project {
-  pid: string;
   name: string;
-  status: ProjectStatus;
   summary: string;
   detail: string;
-  flow?: string[];
-  href?: string;
-  repo?: string;
+  flow: string[];
+  repo: string;
   liveUrl?: string;
 }
 
 export const projects: Project[] = [
   {
-    pid: "01",
+    name: "BunChat",
+    summary: "Temporary chat rooms for text, photos and voice notes.",
+    detail: "Guests join by link without an account. Bun keeps messages in server memory and discards them when the room closes.",
+    flow: ["Create room", "Share invite", "Chat over WebSockets", "Close room"],
+    repo: "https://github.com/Wydoinn/BunChat",
+    liveUrl: "https://app.bunchat.qd.je/",
+  },
+  {
     name: "VibeGuard",
-    status: "ACTIVE",
     summary: "Privacy-first AI writing auditor for better tone, clarity, readability, and inclusivity.",
     detail:
       "A browser-based writing assistant that helps refine language directly where people write, with a focus on useful feedback and privacy-conscious workflows.",
@@ -101,9 +99,7 @@ export const projects: Project[] = [
     liveUrl: "https://vibeguarddd.vercel.app/",
   },
   {
-    pid: "02",
     name: "Echoes",
-    status: "ACTIVE",
     summary: "AI-powered reflections and artistic visualizations for emotional experiences.",
     detail:
       "Transforms written reflections into personalized visual and emotional artifacts, combining a gentle journaling ritual with generative AI expression.",
@@ -112,20 +108,16 @@ export const projects: Project[] = [
     liveUrl: "https://echoesss.vercel.app/",
   },
   {
-    pid: "03",
     name: "TalentOS",
-    status: "STABLE",
     summary:
-      "AI recruitment platform covering onboarding, assessment, screening, resume intelligence, and anti-spoofing - local-first end to end.",
+      "Local hiring software for résumé screening, assessments and identity checks.",
     detail:
       "Designed and built an AI recruitment platform for onboarding, assessment, and screening workflows. It includes ATS-style candidate scoring and ranking, plus identity verification and facial-liveness detection to help prevent spoofing during remote assessments.",
     flow: ["Onboarding", "Assessment", "Screening", "Liveness Verification", "Scoring & Ranking"],
     repo: "https://github.com/Wydoinn/TalentOS",
   },
   {
-    pid: "04",
     name: "TeleICU Monitoring System",
-    status: "STABLE",
     summary:
       "Real-time video monitoring that helps one intensivist supervise multiple ICU patients at once.",
     detail:
@@ -134,9 +126,7 @@ export const projects: Project[] = [
     repo: "https://github.com/Wydoinn/TeleICU-Monitoring-System",
   },
   {
-    pid: "05",
     name: "Traffic Vision",
-    status: "STABLE",
     summary: "Real-time YOLOv8 vehicle detection driving live traffic-signal optimization.",
     detail:
       "Real-time vehicle detection, counting, and flow analysis feeding a live dashboard, used to drive signal-timing optimization end to end from camera feed to insight.",
@@ -144,9 +134,7 @@ export const projects: Project[] = [
     repo: "https://github.com/Wydoinn/Traffic-Vision",
   },
   {
-    pid: "06",
     name: "Predictive Maintenance System",
-    status: "STABLE",
     summary: "Reproducible MLOps pipeline for equipment-failure prediction, with tracked experiments and containerized deployment.",
     detail:
       "Uses the AI4I 2020 predictive-maintenance dataset in a reproducible pipeline with MLflow experiment tracking and Docker-based deployment.",
@@ -154,12 +142,10 @@ export const projects: Project[] = [
     repo: "https://github.com/Wydoinn/Predictive-Maintenance-System",
   },
   {
-    pid: "07",
     name: "ViT-B/16 on CIFAR-100",
-    status: "STABLE",
-    summary: "Vision Transformer reproduced from scratch, 85.52% test accuracy.",
+    summary: "A Vision Transformer fine-tuned to 85.52% test accuracy.",
     detail:
-      "Full reproduction of ViT-B/16 using PyTorch + timm, with ImageNet pretraining, cosine LR schedule, and AdamW. Includes training-curve analysis, attention-map visualization, and an error breakdown - research rigor over just a training script.",
+      "Full reproduction of ViT-B/16 using PyTorch + timm, with ImageNet pretraining, cosine LR schedule, and AdamW. Includes training-curve analysis, attention-map visualization, and an error breakdown.",
     flow: ["ImageNet Pretraining", "CIFAR-100 Fine-Tuning", "Attention Analysis", "Error Breakdown"],
     repo: "https://github.com/Wydoinn/ViT-Cifar100-Reproduction",
   },

@@ -5,15 +5,15 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        bg: "#000000",
-        surface: "#0A0A0A",
+        bg: "#0b0b0c",
+        surface: "#131314",
         surface2: "#111111",
         line: "#262626",
         ink: "#EDEDED",
-        muted: "#8C8C8C",
-        amber: "#FFB000",
+        muted: "#adadaf",
+        amber: "#ff7848",
         amber2: "#FFD27A",
-        teal: "#5EEAD4",
+        teal: "#73dda7",
         danger: "#FF6B5E",
       },
       fontFamily: {

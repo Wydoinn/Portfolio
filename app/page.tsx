@@ -9,7 +9,7 @@ import Testimonials from "@/components/Testimonials";
 
 export default function Home() {
   return (
-    <main>
+    <main id="home">
       <Nav />
       <Hero />
       <Projects />

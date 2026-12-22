@@ -218,7 +218,7 @@ nav a:hover,
     90deg,
     #171616 26%,
     #171616f5 34%,
-    #171616ce 42%,
+    #171616e8 44%,
     #17161600 69%
   );
   z-index: -1;
@@ -244,22 +244,51 @@ h2 {
   letter-spacing: -0.055em;
   line-height: 1.15;
 }
-.feature h2 {
+.feature .project-title {
   margin: 19px 0 12px;
 }
-.feature h2 + p,
-.project span,
-.project > div {
+.feature .project-title + p,
+.project summary span {
   font-size: 15px;
   color: #bcbcbf;
   line-height: 1.7;
 }
-.feature h2 + p {
+.feature .project-title + p {
   max-width: 385px;
   color: #cecccb;
 }
-.feature a {
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 22px;
   margin-top: 24px;
+}
+.project-links a {
+  min-height: 36px;
+}
+.project-links span {
+  color: #c9c8c7;
+  font-size: 13px;
+}
+.project .feature {
+  margin-bottom: 28px;
+}
+.project .project-title {
+  font-size: clamp(26px, 2.5vw, 36px);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+.project .feature img {
+  object-position: 78% center;
+}
+.project .flow {
+  max-width: 390px;
+  margin-top: 16px;
+  color: #cac9c8;
+  font: 12px/1.8 var(--font-mono);
 }
 .section-body {
   padding: 80px 0;
@@ -299,11 +328,6 @@ h2 {
   font: 12px var(--font-mono);
   color: #999;
 }
-.project > div {
-  max-width: 760px;
-  padding: 0 0 32px;
-  margin-left: calc(5% + 10px);
-}
 @media (max-width: 990px) {
   .intro {
     min-height: 460px;
@@ -318,7 +342,7 @@ h2 {
     background: linear-gradient(
       90deg,
       #171616 28%,
-      #171616ed 42%,
+      #171616ed 50%,
       transparent 80%
     );
   }
@@ -404,9 +428,6 @@ h2 {
   }
   .project small {
     display: none;
-  }
-  .project > div {
-    margin: 0;
   }
 }
 @media (prefers-reduced-motion: reduce) {

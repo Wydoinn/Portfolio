@@ -9,7 +9,7 @@ export const profile = {
   role: "AI Engineer",
   location: "Chennai, Tamil Nadu, India",
   tagline:
-    "I build AI systems for computer vision, document search and generative applications.",
+    "My work spans computer vision, large language models (LLMs) and agentic AI.",
   email: "santhoshs1881@gmail.com",
   github: "https://github.com/Wydoinn",
   kaggle: "https://www.kaggle.com/wydoinn",
@@ -18,11 +18,20 @@ export const profile = {
   status: "Open to work",
 };
 
-export const currentProject = {
+interface ProjectCardData {
+  name: string;
+  summary: string;
+  repo: string;
+  image: string;
+  liveUrl?: string;
+}
+
+export const currentProject: ProjectCardData = {
   name: "Chennai Unfolded",
   summary: "A city guide in English and Tamil. Explore Chennai through historic maps, neighbourhood walks and live events.",
   repo: "https://github.com/Wydoinn/Chennai-Unfolded",
   image: "/chennai.webp",
+  liveUrl: "", // Add the public demo URL here when it launches.
 };
 
 export const experience = {
@@ -71,18 +80,17 @@ export const testimonials: Testimonial[] = [
   },
 ];
 
-export interface Project {
-  name: string;
-  summary: string;
+export interface Project extends ProjectCardData {
   detail: string;
   flow: string[];
-  repo: string;
-  liveUrl?: string;
+  category: string;
 }
 
 export const projects: Project[] = [
   {
     name: "BunChat",
+    image: "/projects/bunchat.webp",
+    category: "Real-time chat",
     summary: "Temporary chat rooms for text, photos and voice notes.",
     detail: "Guests join by link without an account. Bun keeps messages in server memory and discards them when the room closes.",
     flow: ["Create room", "Share invite", "Chat over WebSockets", "Close room"],
@@ -91,50 +99,62 @@ export const projects: Project[] = [
   },
   {
     name: "VibeGuard",
+    image: "/projects/vibeguard.webp",
+    category: "Writing assistant",
     summary: "Privacy-first AI writing auditor for better tone, clarity, readability, and inclusivity.",
     detail:
-      "A browser-based writing assistant that helps refine language directly where people write, with a focus on useful feedback and privacy-conscious workflows.",
+      "VibeGuard reviews drafts in the browser and suggests edits for tone, readability and inclusive language.",
     flow: ["Write", "Tone Analysis", "Actionable Feedback", "Refine"],
     repo: "https://github.com/Wydoinn/VibeGuard",
     liveUrl: "https://vibeguarddd.vercel.app/",
   },
   {
     name: "Echoes",
+    image: "/projects/echoes.webp",
+    category: "Generative AI",
     summary: "AI-powered reflections and artistic visualizations for emotional experiences.",
     detail:
-      "Transforms written reflections into personalized visual and emotional artifacts, combining a gentle journaling ritual with generative AI expression.",
+      "Echoes turns a journal entry into a written reflection and an illustration inspired by the mood of the entry.",
     flow: ["Reflection", "Emotion Analysis", "Generative Visual", "Personal Artifact"],
     repo: "https://github.com/Wydoinn/Echoes",
     liveUrl: "https://echoesss.vercel.app/",
   },
   {
     name: "TalentOS",
+    image: "/projects/talentos.webp",
+    category: "Recruitment",
     summary:
       "Local hiring software for résumé screening, assessments and identity checks.",
     detail:
-      "Designed and built an AI recruitment platform for onboarding, assessment, and screening workflows. It includes ATS-style candidate scoring and ranking, plus identity verification and facial-liveness detection to help prevent spoofing during remote assessments.",
+      "TalentOS ranks résumés against job criteria and uses facial liveness checks to verify candidates during remote assessments.",
     flow: ["Onboarding", "Assessment", "Screening", "Liveness Verification", "Scoring & Ranking"],
     repo: "https://github.com/Wydoinn/TalentOS",
   },
   {
     name: "TeleICU Monitoring System",
+    image: "/projects/teleicu.webp",
+    category: "Computer vision",
     summary:
       "Real-time video monitoring that helps one intensivist supervise multiple ICU patients at once.",
     detail:
-      "Combines YOLOv10 detection with Deep SORT tracking for real-time video-based monitoring, improving visibility and care-team efficiency.",
+      "The system combines YOLOv10 detection and Deep SORT tracking so a clinician can monitor multiple ICU video feeds in real time.",
     flow: ["Video Feed", "YOLOv10 Detection", "Deep SORT Tracking", "Real-Time Visibility"],
     repo: "https://github.com/Wydoinn/TeleICU-Monitoring-System",
   },
   {
     name: "Traffic Vision",
+    image: "/projects/traffic.webp",
+    category: "Computer vision",
     summary: "Real-time YOLOv8 vehicle detection driving live traffic-signal optimization.",
     detail:
-      "Real-time vehicle detection, counting, and flow analysis feeding a live dashboard, used to drive signal-timing optimization end to end from camera feed to insight.",
+      "Traffic Vision counts vehicles in live camera feeds with YOLOv8 and uses the traffic flow to adjust signal timings.",
     flow: ["Live Video", "Object Detection", "Traffic Analysis", "Signal Optimization"],
     repo: "https://github.com/Wydoinn/Traffic-Vision",
   },
   {
     name: "Predictive Maintenance System",
+    image: "/projects/maintenance.webp",
+    category: "MLOps",
     summary: "Reproducible MLOps pipeline for equipment-failure prediction, with tracked experiments and containerized deployment.",
     detail:
       "Uses the AI4I 2020 predictive-maintenance dataset in a reproducible pipeline with MLflow experiment tracking and Docker-based deployment.",
@@ -143,9 +163,11 @@ export const projects: Project[] = [
   },
   {
     name: "ViT-B/16 on CIFAR-100",
+    image: "/projects/vit.webp",
+    category: "Deep learning",
     summary: "A Vision Transformer fine-tuned to 85.52% test accuracy.",
     detail:
-      "Full reproduction of ViT-B/16 using PyTorch + timm, with ImageNet pretraining, cosine LR schedule, and AdamW. Includes training-curve analysis, attention-map visualization, and an error breakdown.",
+      "I fine-tuned an ImageNet-pretrained ViT-B/16 on CIFAR-100 with PyTorch and timm, then examined attention maps and classification errors.",
     flow: ["ImageNet Pretraining", "CIFAR-100 Fine-Tuning", "Attention Analysis", "Error Breakdown"],
     repo: "https://github.com/Wydoinn/ViT-Cifar100-Reproduction",
   },

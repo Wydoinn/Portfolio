@@ -31,7 +31,7 @@ export default function Nav() {
     >
       <div className="wrap bar">
         <a className="brand" href="#home" onClick={() => setOpen(false)}>
-          <Image src="/favicon.svg" width={29} height={29} alt="" />
+          <Image src="/favicon.svg?v=2" width={29} height={29} alt="" />
           {profile.name}
         </a>
         <div className="flex items-center gap-3">

@@ -4,12 +4,12 @@ import Icon from "./Icon";
 export default function Testimonials() {
   return (
     <section id="testimonials" className="wrap section-body split">
-      <h2>References</h2>
+      <h2>Recommendation</h2>
       <div>
         {testimonials.map((person) => (
           <figure key={person.profileUrl}>
             <blockquote className="text-lg text-ink">
-              “{person.paragraphs.at(-1)}”
+              “{person.excerpt}”
             </blockquote>
             <details className="my-5">
               <summary className="cursor-pointer text-sm hover:text-amber">
@@ -38,8 +38,10 @@ export default function Testimonials() {
                 rel="noreferrer"
               >
                 {person.company}
-              </a>{" "}
-              · {person.date}
+              </a>
+              <span className="block mt-1 text-sm text-muted">
+                {person.relationship} · {person.date}
+              </span>
             </figcaption>
           </figure>
         ))}

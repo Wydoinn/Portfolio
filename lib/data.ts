@@ -9,7 +9,7 @@ export const profile = {
   role: "AI Engineer",
   location: "Chennai, Tamil Nadu, India",
   tagline:
-    "My work spans computer vision, large language models (LLMs) and agentic AI.",
+    "I work across machine learning and deep learning, from computer vision to large language models and AI agents.",
   email: "santhoshs1881@gmail.com",
   github: "https://github.com/Wydoinn",
   kaggle: "https://www.kaggle.com/wydoinn",
@@ -59,23 +59,27 @@ export interface Testimonial {
   profileUrl: string;
   companyUrl: string;
   date: string;
+  relationship: string;
+  excerpt: string;
   paragraphs: string[];
 }
 
-// Add future recommendations here. The carousel will automatically include them.
 export const testimonials: Testimonial[] = [
   {
     name: "Niraj Mani",
-    role: "Manager Engineering & Utilities",
+    role: "Engineering & Utilities",
     company: "ITC Limited",
     profileUrl: "https://www.linkedin.com/in/nirrajmani/",
     companyUrl: "https://www.linkedin.com/company/itc-limited/posts/?feedView=all",
-    date: "2023",
+    date: "February 20, 2025",
+    relationship: "Client",
+    excerpt: "His determination and problem-solving abilities were essential in connecting our AI model (trained on YOLO) to its practical application.",
     paragraphs: [
-      "In 2023, we set out to build an experimental AI-driven inventory management system using vision-based detection - work that demanded real skill in both model training and Python.",
-      "Finding the right talent was difficult until I found Mr. Santhosh, a committed computer science student, on LinkedIn. Despite his college workload, he took on the challenge with remarkable persistence and problem-solving ability, connecting our YOLO-trained model to its practical application.",
-      "His work led to a significant breakthrough - something that had yet to be implemented anywhere in India at the time.",
-      "I am confident Santhosh will accomplish great things in the field of AI.",
+      "In 2023, we set out to create an innovative AI-driven inventory management system designed to monitor inventory levels using vision-based detection. This project was experimental and required significant effort in training AI models and programming in Python to accurately extract data from the system.",
+      "At first, we encountered some challenges, including the departure of a team member due to time constraints. It was difficult to find the right talent—until I discovered Mr. Santhosh, a committed computer science student, on LinkedIn.",
+      "Despite his college responsibilities, Santhosh embraced this challenge with remarkable enthusiasm. He dedicated countless hours after class, sought advice from his peers and professors whenever necessary, and remained persistent. His determination and problem-solving abilities were essential in connecting our AI model (trained on YOLO) to its practical application.",
+      "Thanks to his hard work, we made a significant breakthrough—something that has yet to be implemented anywhere in India. His contributions to tailoring the Python programming to meet our specific needs were transformative.",
+      "I wish Mr. Santhosh all the best in his future pursuits. With his dedication and skills, I am confident he will accomplish great things in the field of AI!",
     ],
   },
 ];
@@ -91,7 +95,7 @@ export const projects: Project[] = [
     name: "BunChat",
     image: "/projects/bunchat.webp",
     category: "Real-time chat",
-    summary: "Temporary chat rooms for text, photos and voice notes.",
+    summary: "Private chat rooms that disappear.",
     detail: "Guests join by link without an account. Bun keeps messages in server memory and discards them when the room closes.",
     flow: ["Create room", "Share invite", "Chat over WebSockets", "Close room"],
     repo: "https://github.com/Wydoinn/BunChat",
@@ -101,7 +105,7 @@ export const projects: Project[] = [
     name: "VibeGuard",
     image: "/projects/vibeguard.webp",
     category: "Writing assistant",
-    summary: "Privacy-first AI writing auditor for better tone, clarity, readability, and inclusivity.",
+    summary: "AI feedback on tone and clarity.",
     detail:
       "VibeGuard reviews drafts in the browser and suggests edits for tone, readability and inclusive language.",
     flow: ["Write", "Tone Analysis", "Actionable Feedback", "Refine"],
@@ -112,7 +116,7 @@ export const projects: Project[] = [
     name: "Echoes",
     image: "/projects/echoes.webp",
     category: "Generative AI",
-    summary: "AI-powered reflections and artistic visualizations for emotional experiences.",
+    summary: "Journal entries turned into art.",
     detail:
       "Echoes turns a journal entry into a written reflection and an illustration inspired by the mood of the entry.",
     flow: ["Reflection", "Emotion Analysis", "Generative Visual", "Personal Artifact"],
@@ -123,8 +127,7 @@ export const projects: Project[] = [
     name: "TalentOS",
     image: "/projects/talentos.webp",
     category: "Recruitment",
-    summary:
-      "Local hiring software for résumé screening, assessments and identity checks.",
+    summary: "Résumé screening and identity checks.",
     detail:
       "TalentOS ranks résumés against job criteria and uses facial liveness checks to verify candidates during remote assessments.",
     flow: ["Onboarding", "Assessment", "Screening", "Liveness Verification", "Scoring & Ranking"],
@@ -134,8 +137,7 @@ export const projects: Project[] = [
     name: "TeleICU Monitoring System",
     image: "/projects/teleicu.webp",
     category: "Computer vision",
-    summary:
-      "Real-time video monitoring that helps one intensivist supervise multiple ICU patients at once.",
+    summary: "Live video tracking for ICU teams.",
     detail:
       "The system combines YOLOv10 detection and Deep SORT tracking so a clinician can monitor multiple ICU video feeds in real time.",
     flow: ["Video Feed", "YOLOv10 Detection", "Deep SORT Tracking", "Real-Time Visibility"],
@@ -145,7 +147,7 @@ export const projects: Project[] = [
     name: "Traffic Vision",
     image: "/projects/traffic.webp",
     category: "Computer vision",
-    summary: "Real-time YOLOv8 vehicle detection driving live traffic-signal optimization.",
+    summary: "Traffic signals guided by vehicle counts.",
     detail:
       "Traffic Vision counts vehicles in live camera feeds with YOLOv8 and uses the traffic flow to adjust signal timings.",
     flow: ["Live Video", "Object Detection", "Traffic Analysis", "Signal Optimization"],
@@ -155,7 +157,7 @@ export const projects: Project[] = [
     name: "Predictive Maintenance System",
     image: "/projects/maintenance.webp",
     category: "MLOps",
-    summary: "Reproducible MLOps pipeline for equipment-failure prediction, with tracked experiments and containerized deployment.",
+    summary: "Machine learning for failure prediction.",
     detail:
       "Uses the AI4I 2020 predictive-maintenance dataset in a reproducible pipeline with MLflow experiment tracking and Docker-based deployment.",
     flow: ["Raw Data", "Preprocessing", "Model Training", "Evaluation", "Monitoring & Retraining"],
@@ -165,7 +167,7 @@ export const projects: Project[] = [
     name: "ViT-B/16 on CIFAR-100",
     image: "/projects/vit.webp",
     category: "Deep learning",
-    summary: "A Vision Transformer fine-tuned to 85.52% test accuracy.",
+    summary: "85.52% accuracy on CIFAR-100.",
     detail:
       "I fine-tuned an ImageNet-pretrained ViT-B/16 on CIFAR-100 with PyTorch and timm, then examined attention maps and classification errors.",
     flow: ["ImageNet Pretraining", "CIFAR-100 Fine-Tuning", "Attention Analysis", "Error Breakdown"],

@@ -298,12 +298,17 @@ h2 {
 }
 .project summary {
   display: grid;
-  grid-template-columns: 5% 35% 1fr 40px;
+  grid-template-columns: 5% max(285px, 35%) minmax(0, 1fr) 28px;
   align-items: center;
   cursor: pointer;
   gap: 10px;
   padding: 23px 0;
   list-style: none;
+}
+.project summary span {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
 }
 .project summary::-webkit-details-marker {
   display: none;
@@ -329,6 +334,12 @@ h2 {
   color: #999;
 }
 @media (max-width: 990px) {
+  .project strong {
+    font-size: 17px;
+  }
+  .project summary span {
+    font-size: 14px;
+  }
   .intro {
     min-height: 460px;
   }
@@ -420,11 +431,14 @@ h2 {
     padding: 55px 0;
   }
   .project summary {
-    grid-template-columns: 1fr 26px;
+    grid-template-columns: minmax(0, 1fr) 26px;
     gap: 7px;
   }
   .project summary:after {
     grid-area: 1/2;
+  }
+  .project summary span {
+    grid-column: 1 / -1;
   }
   .project small {
     display: none;
@@ -439,6 +453,19 @@ h2 {
   }
   .art:hover canvas {
     transform: none;
+  }
+}
+@media (max-width: 360px) {
+  .project strong {
+    font-size: 15px;
+  }
+  .project summary span {
+    font-size: 13px;
+  }
+}
+@media (min-width: 768px) and (max-width: 1060px) {
+  #testimonials h2 {
+    font-size: 3.6vw;
   }
 }
 .wrap.section-body {

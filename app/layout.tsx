@@ -17,6 +17,8 @@ export const metadata: Metadata = {
   keywords: [
     "AI engineer",
     "machine learning",
+    "deep learning",
+    "agentic AI",
     "GenAI",
     "LLM",
     "RAG",
@@ -26,7 +28,8 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: profile.name, url: profile.github }],
   icons: {
-    icon: "/favicon.svg",
+    icon: { url: "/favicon.svg?v=2", type: "image/svg+xml", sizes: "any" },
+    apple: { url: "/apple-touch-icon.png", type: "image/png", sizes: "180x180" },
   },
   openGraph: {
     title: `${profile.name} - ${profile.role}`,
